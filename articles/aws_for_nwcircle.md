@@ -3,7 +3,7 @@ title: "AWSをサークルで"
 emoji: "☁️"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: [aws, cloud]
-published: false
+published: true
 ---
 
 :::message
