@@ -2,6 +2,10 @@
 
 ## 2026-12-14
 
+- 変更したファイル：notes/index.html、HANDOVER.md
+- 内容：notes/index.html に bookmarks_2026_12_14.html へのリンクを追加した
+- 次にやること：bookmarks_2026_12_14.html 本体はユーザーが追加したファイルで未コミット。コミットに含めるか決める
+
 - 変更したファイル：index.html、docs/index.html、README.md、HANDOVER.md
 - 内容：トップページの構成一覧から存在しない trash/ を削除し、pkt/ と GEMINI.md を追加した。docs/index.html の切れていたリンク2件を実在するファイル（CiscoCliConfig_Rev1.0.html、nwcirclePlan2026_ver1.0.html）に修正した。README.md のコメント内の構成図も同じ内容にそろえた
 - 次にやること：docs/ の PDF など、一覧に載っていない資料を追加するか決める
