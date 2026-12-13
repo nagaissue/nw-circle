@@ -3,6 +3,10 @@
 ## 2026-12-14
 
 - 変更したファイル：articles/aws_for_nwcircle.md、HANDOVER.md
+- 内容：1.2 の年表に「2009年 Amazon RDS を公開」「2010年 Amazon 自身の通販サイトのシステムを AWS に移行」を追加し、年表の後の文に2010年の移行を1文足した（いずれも Wikipedia で確認）
+- 次にやること：ガバメントクラウドへの選定は、Wikipedia では「2020年10月26日、デジタル庁が選定」とあるが、デジタル庁の発足（2021年9月）と合わず、一次資料も見つからなかったため年表に入れていない。デジタル庁や AWS の発表で年を確かめてから追加する
+
+- 変更したファイル：articles/aws_for_nwcircle.md、HANDOVER.md
 - 内容：2章の図に残っていた「ルーター」を「ルータ」に直し、記事内の表記を「ルータ」に統一した
 
 - 変更したファイル：articles/aws_for_nwcircle.md、HANDOVER.md
