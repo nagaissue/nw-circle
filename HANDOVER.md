@@ -1,5 +1,10 @@
 # サークル計画・概要 なぜなぜ質問記録
 
+## 2026-12-14
+
+- 変更したファイル：articles/aws_for_nwcircle.md、HANDOVER.md
+- 内容：記事内の「サーバー」をすべて「サーバ」に統一した（本文、表、mermaid図のラベル、「Webサーバ」「ゲームサーバ」「仮想サーバ」を含む）
+
 ## 2026-12-13
 
 - 変更したファイル：articles/aws_for_nwcircle.md、HANDOVER.md
