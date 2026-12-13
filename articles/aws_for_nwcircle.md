@@ -88,15 +88,17 @@ AWSは、通販サイトで知られるAmazonのグループ会社が運営す�
 | 項目 | AWS | Microsoft Azure | Google Cloud | さくらのクラウド |
 | --- | --- | --- | --- | --- |
 | 運営会社 | Amazon（米国） | Microsoft（米国） | Google（米国） | さくらインターネット（日本） |
-| サービス開始 | 2006年 | 2010年 | 2008年 | 2011年 |
-| 特徴 | 世界シェア1位。サービスの種類が多い | WindowsやMicrosoft 365など、Microsoft製品と組み合わせやすい | データ分析やAIに強い | 国産のクラウド。料金が日本円で、日本語のサポートを受けられる |
-| 日本のリージョン | 東京、大阪 | 東日本、西日本 | 東京、大阪 | 石狩（北海道）、東京 |
-| ガバメントクラウド | 対象 | 対象 | 対象 | 対象 |
+| サービス開始[^start] | 2006年 | 2010年※ | 2008年※ | 2011年 |
+| 特徴[^feature] | 世界シェア1位。サービスの種類が多い | WindowsやMicrosoft 365など、Microsoft製品と組み合わせやすい | データ分析やAIに強い | 国産のクラウド。データセンターが国内にあり、日本語のサポートを受けられる |
+| 日本のリージョン[^region] | 東京、大阪 | 東日本、西日本 | 東京、大阪 | 石狩（北海道）、東京 |
+| ガバメントクラウド[^govcloud] | 対象 | 対象 | 対象 | 対象 |
 
 **ガバメントクラウド** は、国や自治体のシステムを動かすためにデジタル庁が認めたクラウドです。さくらのクラウドは、2026年3月にデジタル庁が求める技術要件をすべて満たしたことが確認され、国産のクラウドとして注目されています。
 
 :::message
 表の内容は2026年12月時点のものです。ガバメントクラウドには、表の4つのほかにOracle Cloudも含まれます。
+
+※サービス開始の年は、会社によって数え方が違います。Azureは2008年に発表され、2010年に一般の提供が始まりました。Google Cloudの2008年は、最初のサービス「Google App Engine」が発表された年です。
 :::
 
 ### 1.4 自分で持つか、借りるか（オンプレミスとの違い）
@@ -329,6 +331,10 @@ flowchart TB
 - [ガバメントクラウド（デジタル庁）](https://www.digital.go.jp/policies/gov_cloud)
 - [サブネットのルートテーブル（AWS公式ドキュメント）](https://docs.aws.amazon.com/ja_jp/vpc/latest/userguide/subnet-route-tables.html)
 
+[^start]: [Our Origins（AWS）](https://aws.amazon.com/about-aws/our-origins/)、[About Microsoft（Microsoft）](https://news.microsoft.com/about/)、[Introducing Google App Engine + our new blog（Google Cloud Platform Blog、2008年4月7日）](https://cloudplatform.googleblog.com/2008/04/introducing-google-app-engine-our-new.html)、[「さくらのクラウド」の提供を開始しました（さくらインターネット、2011年11月15日）](https://www.sakura.ad.jp/corporate/information/announcements/2011/11/15/584/)
+[^feature]: AWSの世界シェアは[Amazon Web Services（Wikipedia）](https://ja.wikipedia.org/wiki/Amazon_Web_Services)、さくらのクラウドは[さくらのクラウドの特長について教えてください。（さくらのクラウド）](https://cloud.sakura.ad.jp/faq/features/)
+[^region]: [AWS リージョン（AWS公式ドキュメント）](https://docs.aws.amazon.com/ja_jp/global-infrastructure/latest/regions/aws-regions.html)、[Azure リージョンの一覧（Microsoft Learn）](https://learn.microsoft.com/ja-jp/azure/reliability/availability-zones-region-support)、[リージョンとゾーンの違いを教えてください。（さくらのクラウド）](https://cloud.sakura.ad.jp/faq/region-and-zone-difference/)
+[^govcloud]: [ガバメントクラウド整備のためのクラウドサービスの提供 －令和8年度募集－における審査結果（デジタル庁、PDF）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d6b5753c-c4eb-4ee6-92d0-21b3fa945a82/8bcd22f0/20260327_policies_gov_cloud_outline_01.pdf)
 [^daiso]: [Daiso Built Data Analysis Tools Using AWS（AWS導入事例）](https://aws.amazon.com/solutions/case-studies/daiso-case-study/)
 [^cygames]: [Cygames、ウマ娘・グラブルなど5作をAWS移行　「一から構築」より早期再開を優先（ビジネス＋IT／Yahoo!ニュース、2026年12月11日）](https://news.yahoo.co.jp/articles/88b2e11e69fbf66f8d3334dfb5400d36ed62ab41)
 [^nec]: [2週間で12万人規模へ – NEC が Claude Desktop on Amazon Bedrock で実現したセキュアな全社 AI 環境（AWSブログ）](https://aws.amazon.com/jp/blogs/news/nec-claude-desktop-bedrock-120k-users-2-weeks/)
