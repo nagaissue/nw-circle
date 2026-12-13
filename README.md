@@ -3,7 +3,7 @@
 ネットワークサークルの活動資料を共有しています  
 Zennブログはサークルとプライベートをまとめて公開する予定です
 
-[資料閲覧用のVercelサイト(WIP)](https://nw-circle.vercel.app/)
+[リポジトリ閲覧Vercelページ](https://nw-circle.vercel.app/)
 
 <!--
 ## リポジトリ構成
