@@ -180,7 +180,7 @@ flowchart TB
   Inet(("インターネット"))
   subgraph OnPre["オンプレミス"]
     FW["ファイアウォール（FW）"]
-    R["ルーター"]
+    R["ルータ"]
     subgraph Subnet["サブネット"]
       SW["スイッチ"]
       SV1["サーバ"]
