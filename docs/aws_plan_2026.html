@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AWS活動計画（暫定）</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background: #eef1f4;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+      color: #222;
+      line-height: 1.8;
+    }
+
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 48px 56px;
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      font-size: 24pt;
+      text-align: center;
+      margin: 0 0 24px;
+    }
+
+    h2 {
+      font-size: 14pt;
+      border-bottom: 2px solid #3d6fa5;
+      padding-bottom: 4px;
+      margin-top: 40px;
+    }
+
+    h3 {
+      font-size: 12pt;
+      margin-top: 24px;
+    }
+
+    p {
+      font-size: 12pt;
+      margin: 12px 0;
+    }
+
+    ul {
+      font-size: 12pt;
+      margin: 8px 0;
+      padding-left: 1.4em;
+    }
+
+    ul.checklist {
+      list-style: none;
+      padding-left: 0.4em;
+    }
+
+    ul.checklist input {
+      margin-right: 6px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 10.5pt;
+      margin: 12px 0 28px;
+    }
+
+    th,
+    td {
+      border: 1px solid #999;
+      padding: 6px 8px;
+      vertical-align: middle;
+      text-align: left;
+    }
+
+    th {
+      background: #CAEDFB;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    td.center {
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .note {
+      font-size: 11pt;
+      background: #fff8e6;
+      border-left: 4px solid #FF9900;
+      padding: 8px 12px;
+      margin: 12px 0 28px;
+    }
+
+    @media (max-width: 600px) {
+      .wrap {
+        padding: 24px 16px;
+      }
+
+      h1 {
+        font-size: 18pt;
+      }
+
+      table {
+        display: block;
+        overflow-x: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <h1>AWS活動計画（暫定）</h1>
+
+    <ul>
+      <li>状態：<strong>暫定</strong>（未確定の事項は「確認事項」を参照）</li>
+      <li>作成日：2026-12-19</li>
+      <li>指導：永井、奥山（どちらも生産電情科3年。奥山はAWS Academy Cloud Foundationsのバッジを取得済み）</li>
+      <li>参加者：ネットワークサークルのメンバーと、電情科の友人・先輩</li>
+      <li>関連記事：<a href="https://zenn.dev/nagaissue/articles/aws_for_nwcircle" target="_blank" rel="noopener">AWSをサークルで</a></li>
+    </ul>
+
+    <h2>1. 目的</h2>
+    <ul>
+      <li>AWS Academy Cloud Foundations（以下、コース）を受講して修了する</li>
+      <li>最終的に、AWS認定 クラウドプラクティショナーの取得を目指す</li>
+    </ul>
+
+    <h2>2. 前提と制約</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>項目</th>
+          <th>内容</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="center">活動日</td>
+          <td>毎週月曜日。活動は学校で行う</td>
+        </tr>
+        <tr>
+          <td class="center">期間</td>
+          <td>2026年12月〜2027年2月（コースの期限は3月まで）</td>
+        </tr>
+        <tr>
+          <td class="center">冬休み</td>
+          <td>2026/12/26〜2027/1/11。この間は活動しない（読んでおく課題の案内だけはできる）</td>
+        </tr>
+        <tr>
+          <td class="center">活動回数</td>
+          <td>7回（12/21、1/18、1/25、2/1、2/8、2/15、2/22）</td>
+        </tr>
+        <tr>
+          <td class="center">扱う範囲</td>
+          <td>モジュール1〜9。<strong>モジュール10（Auto Scaling and Monitoring）は扱わない</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p>12/28と1/4は冬休み中、1/11は冬休みの最終日（成人の日）なので活動しない。</p>
+
+    <h2>3. コースのモジュール構成</h2>
+    <p><a href="https://extendedlearning.ubc.ca/courses/aws-academy-cloud-foundations/0153" target="_blank" rel="noopener">UBC Extended Learningのコース紹介</a>によると、10モジュール、6つのラボ、ケーススタディ1つ、模擬試験1回で、合計20〜22時間ほどかかる。</p>
+    <table>
+      <thead>
+        <tr>
+          <th>No.</th>
+          <th>モジュール</th>
+          <th>活動で扱うか</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="center">1</td>
+          <td>Cloud Concepts Overview</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">2</td>
+          <td>Cloud Economics and Billing</td>
+          <td>扱う（冬休みに読む）</td>
+        </tr>
+        <tr>
+          <td class="center">3</td>
+          <td>AWS Global Infrastructure Overview</td>
+          <td>扱う（冬休みに読む）</td>
+        </tr>
+        <tr>
+          <td class="center">4</td>
+          <td>AWS Cloud Security</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">5</td>
+          <td>Networking and Content Delivery</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">6</td>
+          <td>Compute</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">7</td>
+          <td>Storage</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">8</td>
+          <td>Databases</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">9</td>
+          <td>Cloud Architecture</td>
+          <td>扱う</td>
+        </tr>
+        <tr>
+          <td class="center">10</td>
+          <td>Auto Scaling and Monitoring</td>
+          <td><strong>扱わない</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <div class="note"><strong>注意：</strong>AWSが公式に公開している最新版のモジュール一覧は見つかっていない。上の表は大学のページにもとづく。AWSが作ったコース概要（2019年版 v1.0など）は5モジュールの古い構成で、今とは異なる。ラボがどのモジュールに付いているかも確認できていない。正確な構成は、コースの画面で確かめる（→ 確認事項）。</div>
+
+    <h2>4. 日程</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>回</th>
+          <th>日付</th>
+          <th>扱うモジュール</th>
+          <th>内容</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="center">1</td>
+          <td class="center">12/21</td>
+          <td class="center">導入、1</td>
+          <td>記事「AWSをサークルで」でAWSの全体像を説明する。<strong>全員のコース登録を済ませる</strong>。モジュール1を一緒に進める</td>
+        </tr>
+        <tr>
+          <td class="center">—</td>
+          <td class="center">冬休み</td>
+          <td class="center">（2、3）</td>
+          <td>課題として案内する（任意）：モジュール2・3と、記事の1章・3章を読んでおく</td>
+        </tr>
+        <tr>
+          <td class="center">2</td>
+          <td class="center">1/18</td>
+          <td class="center">2・3の振り返り、4</td>
+          <td>冬休みの分をナレッジチェックで確かめる。モジュール4：責任共有モデル、IAM</td>
+        </tr>
+        <tr>
+          <td class="center">3</td>
+          <td class="center">1/25</td>
+          <td class="center">5</td>
+          <td>ネットワーク：VPC、サブネット、セキュリティグループ</td>
+        </tr>
+        <tr>
+          <td class="center">4</td>
+          <td class="center">2/1</td>
+          <td class="center">6</td>
+          <td>コンピューティング：EC2</td>
+        </tr>
+        <tr>
+          <td class="center">5</td>
+          <td class="center">2/8</td>
+          <td class="center">7</td>
+          <td>ストレージ：EBS、S3</td>
+        </tr>
+        <tr>
+          <td class="center">6</td>
+          <td class="center">2/15</td>
+          <td class="center">8</td>
+          <td>データベース：RDS</td>
+        </tr>
+        <tr>
+          <td class="center">7</td>
+          <td class="center">2/22</td>
+          <td class="center">9、まとめ</td>
+          <td>クラウドの設計。記事4章の構成図で全体を振り返る。最終試験と3月の進め方を説明する</td>
+        </tr>
+        <tr>
+          <td class="center">—</td>
+          <td class="center">3月</td>
+          <td class="center">—</td>
+          <td>各自で最終試験を受け、修了する。遅れた人が追いつく期間にする</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>各回にラボがあれば、活動の中で行う。</p>
+
+    <h3>日程の考え方</h3>
+    <ul>
+      <li>2回目以降は、1回に1モジュールにして量をそろえる。モジュール9にはラボがないので、最終回はまとめにも時間を使える</li>
+      <li>冬休みには、ラボのない知識中心のモジュール2・3を割り当てる。課題は任意にして、1/18の振り返りで追いつけるようにする</li>
+      <li>ネットワーク（モジュール5）は、セキュリティ（モジュール4）の後に置く。セキュリティグループやIAMの考え方を先に学ぶと、VPCのラボが分かりやすい</li>
+      <li>2月で区切り、3月の期限までの1か月を予備の期間にする</li>
+    </ul>
+
+    <h2>5. 指導の分担（案）</h2>
+    <ul>
+      <li>毎回、講義の担当とサポートの担当を分ける
+        <ul>
+          <li>講義の担当：前半に要点を説明する</li>
+          <li>サポートの担当：後半のラボで席を回り、つまずいた人を助ける</li>
+        </ul>
+      </li>
+      <li>担当は回ごとに交代する。例えば、モジュール5（ネットワーク）は永井、モジュール4・6は奥山</li>
+      <li>奥山には、修了した人として、ラボでつまずきやすいところや最終試験の傾向を伝えてもらう</li>
+      <li>知識の差が大きい場合は、2人1組（サークルのメンバーとほかの科の人）で演習する</li>
+    </ul>
+
+    <h2>6. モジュール10を扱わないことの注意</h2>
+    <ul>
+      <li><strong>コースの修了：</strong>最終試験の範囲にモジュール10が入っていると、点を取りにくくなるおそれがある</li>
+      <li><strong>資格試験：</strong>ELB、Auto Scaling、CloudWatchはクラウドプラクティショナーの試験範囲。受験する人には、3月に各自で読むよう案内する</li>
+    </ul>
+
+    <h2>7. 確認事項</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" disabled>今の版のモジュール構成と、ラボがどのモジュールに付いているか（コースの画面で確かめる）</li>
+      <li><input type="checkbox" disabled>コースの修了条件と、最終試験の範囲にモジュール10が入っているか</li>
+      <li><input type="checkbox" disabled>クラスを誰が作るか（AWS Academyの教員アカウントを持つ人）と、登録の手順</li>
+      <li><input type="checkbox" disabled>12/21までに参加者の名簿（氏名、登録に使うメールアドレス）を集める</li>
+      <li><input type="checkbox" disabled>2月に、学校の行事や試験で活動できない月曜日がないか</li>
+      <li><input type="checkbox" disabled>1回の活動時間と、ラボを時間内に終えられるか</li>
+      <li><input type="checkbox" disabled>修了者に資格試験の割引券が出るかどうかと、受け取る条件</li>
+    </ul>
+
+    <h2>8. 出典</h2>
+    <ul>
+      <li><a href="https://extendedlearning.ubc.ca/courses/aws-academy-cloud-foundations/0153" target="_blank" rel="noopener">AWS Academy Cloud Foundations（UBC Extended Learning）</a>：10モジュールの一覧、6つのラボ、20〜22時間</li>
+      <li><a href="https://aubh.edu.bh/wp-content/uploads/2022/09/AWS-Academy-Cloud-Foundations-ACF-Course-Outline.pdf" target="_blank" rel="noopener">AWS Academy Cloud Foundations Course Outline v1.0、2019-05-28（AUBHが掲載）</a>：古い版の構成</li>
+      <li><a href="https://www.cscc.edu/workforce/employers/amazon/pdf/Academy%20Cloud%20Foundations%20Course%20Outline%20[English].pdf" target="_blank" rel="noopener">AWS Academy Cloud Foundations Course Outline（CSCCが掲載）</a>：古い版の構成</li>
+      <li><a href="https://aws.amazon.com/training/awsacademy/" target="_blank" rel="noopener">AWS Academy（AWS公式）</a>：コースの説明</li>
+    </ul>
+
+  </div>
+</body>
+
+</html>

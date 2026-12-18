@@ -1,5 +1,22 @@
 # サークル計画・概要 なぜなぜ質問記録
 
+## 2026-12-19
+
+- 変更したファイル：docs/aws_plan_2026.html、HANDOVER.md
+- 内容：関連記事のリンクを ../articles/aws_for_nwcircle.md から Zenn の公開 URL（https://zenn.dev/nagaissue/articles/aws_for_nwcircle）に替え、新しいタブで開くようにした
+
+- 変更したファイル：docs/aws_plan_2026.html（新規）、docs/aws_plan_2026.md（削除）、docs/index.html、HANDOVER.md
+- 内容：AWS活動計画を Markdown から HTML に変えた。内容は変えず、見た目は nwcirclePlan2026_ver1.0.html に合わせた（スマホでは表を横にスクロールできるようにした）。md ファイルは削除し、docs/index.html のリンクを aws_plan_2026.html に張り替えた。下にある md についての記録は当時のまま残している
+- 次にやること：関連記事へのリンク（../articles/aws_for_nwcircle.md）は Vercel では Markdown のまま表示されるので、Zenn の公開 URL に差し替えるか決める
+
+- 変更したファイル：docs/index.html、HANDOVER.md
+- 内容：docs/index.html の一覧に aws_plan_2026.md へのリンクを追加した（ほかの項目に合わせてファイル名の順で先頭に置いた）
+- 次にやること：Vercel で .md がどう表示されるか（そのままの文字で表示されるか、ダウンロードになるか）を確かめる
+
+- 変更したファイル：docs/aws_plan_2026.md（新規）、HANDOVER.md
+- 内容：12月〜2月のAWS活動の暫定計画を新しく作った。月曜日の活動7回（12/21、1/18〜2/22）にAWS Academy Cloud Foundationsのモジュール1〜9を割り当て、モジュール10は扱わない。冬休み（12/26〜1/11）には、読んでおく課題としてモジュール2・3を案内する。ほかに、永井・奥山の指導の分担案、モジュール10を外すことの注意、確認事項、出典を載せた。モジュール一覧はUBC Extended Learningのページにもとづく（AWSが公式に公開している最新版は見つかっていない）
+- 次にやること：確認事項（今の版のモジュールとラボの構成、修了の条件、クラスの作成と名簿、2月の活動日）を確かめて、計画を確定する。docs/index.html の一覧はHTMLの資料だけを載せているので、この md は追加していない。確定したら、記事 aws_for_nwcircle.md の TODO（コースの受講方法・期間）に反映する
+
 ## 2026-12-14
 
 - 変更したファイル：index.html、docs/index.html、README.md、HANDOVER.md
