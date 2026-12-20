@@ -1,59 +1,26 @@
+<!DOCTYPE html>
+<html lang="ja">
 <head>
-	<meta charset="UTF-8">
-	<!--<link rel="stylesheet" href="command_doc_css.css">-->
-	<style>
-        .mode-group {
-            border: 1px solid #ddd;
-            border-radius: 8px;
-            margin-bottom: 20px;
-            overflow: hidden;
-        }
-
-        .mode-header {
-            background-color: #f8f9fa;
-            padding: 10px 15px;
-            display: flex;
-            align-items: center;
-            border-bottom: 2px solid #eee;
-        }
-
-        .prompt {
-            font-family: 'Courier New', monospace;
-            background: #333;
-            color: #00FF00; /* ターミナル風の緑 */
-            padding: 2px 8px;
-            border-radius: 4px;
-            margin-right: 15px;
-            font-weight: bold;
-        }
-
-        .cmd-table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        .cmd-table td, .cmd-table th {
-            padding: 12px;
-            border-bottom: 1px solid #eee;
-            text-align: left;
-        }
-
-        .cmd-table code {
-            background: #eef;
-            padding: 2px 5px;
-            border-radius: 3px;
-            color: #d63384;
-        }
-	</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciscoルータ 基本コマンド一覧 - ネットワークサークル 資料</title>
+    <link rel="stylesheet" href="assets/viewer.css">
+    <script src="assets/viewer.js"></script>
 </head>
-<section id="router-commands">
-    <h2>Ciscoルータ 基本コマンド一覧</h2>
+<body>
+
+<header class="viewer-header">
+    <span class="viewer-title"></span>
+</header>
+
+<main id="router-commands" class="command-page">
+    <h1>Ciscoルータ 基本コマンド一覧</h1>
     
     <!-- モードごとのグループ -->
     <div class="mode-group user-mode">
         <div class="mode-header">
             <span class="prompt">Router&gt;</span>
-            <h3>ユーザEXECモード</h3>
+            <h2>ユーザEXECモード</h2>
         </div>
         <table class="cmd-table">
             <tr>
@@ -77,7 +44,7 @@
     <div class="mode-group privileged-mode">
         <div class="mode-header">
             <span class="prompt">Router#</span>
-            <h3>特権EXECモード</h3>
+            <h2>特権EXECモード</h2>
         </div>
         <table class="cmd-table">
             <tr>
@@ -88,4 +55,11 @@
             <!-- 他のコマンドも同様に -->
         </table>
     </div>
-</section>
+</main>
+
+    <footer class="viewer-footer">
+        <a href="index.html" class="back-link">資料一覧へ戻る</a>
+    </footer>
+
+</body>
+</html>
