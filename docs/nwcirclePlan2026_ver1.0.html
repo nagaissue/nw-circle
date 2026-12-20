@@ -111,7 +111,19 @@
       margin: 8px 0;
       padding-left: 1.4em;
     }
-  </style>
+  
+/* 一覧へ戻るボタン（画面の下に固定し、印刷には出さない） */
+.back-bar { position: sticky; bottom: 0; padding: 10px 20px; border-top: 1px solid #d5dcd8; background: #fff; }
+.back-bar a { display: inline-block; padding: 6px 14px; border: 1px solid #d5dcd8; border-radius: 4px; color: #1c2420; font-size: 14px; font-weight: 600; line-height: 1.7; text-decoration: none; }
+.back-bar a:hover { border-color: #0b6b43; color: #0b6b43; }
+@media print { .back-bar { display: none; } }
+.back-bar { margin: 40px -16px -40px; }
+/* スマホでは余白を減らし、表だけを横にスクロールする */
+@media (max-width: 600px) {
+  .wrap { padding: 24px 16px; }
+  table { display: block; overflow-x: auto; }
+}
+</style>
 </head>
 
 <body>
@@ -218,6 +230,7 @@
     </ul>
 
   </div>
+<nav class="back-bar"><a href="index.html">配布資料の一覧へ戻る</a></nav>
 </body>
 
 </html>

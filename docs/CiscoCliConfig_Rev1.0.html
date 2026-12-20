@@ -2,6 +2,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cisco CLI設定コマンド一覧</title>
 <style>
 * { box-sizing: border-box; }
@@ -98,6 +99,22 @@ td.code {
 td.note {
   color: #777;
   font-size: 12px;
+}
+
+/* 一覧へ戻るボタン（画面の下に固定し、印刷には出さない） */
+.back-bar { position: sticky; bottom: 0; padding: 10px 20px; border-top: 1px solid #d5dcd8; background: #fff; }
+.back-bar a { display: inline-block; padding: 6px 14px; border: 1px solid #d5dcd8; border-radius: 4px; color: #1c2420; font-size: 14px; font-weight: 600; line-height: 1.7; text-decoration: none; }
+.back-bar a:hover { border-color: #0b6b43; color: #0b6b43; }
+@media print { .back-bar { display: none; } }
+.back-bar { margin: 32px -16px -32px; }
+
+/* スマホでは表だけを横にスクロールする */
+@media (max-width: 768px) {
+  .wrap { border-radius: 0; }
+  .panels { padding: 16px 12px 24px; }
+  .panel { overflow-x: auto; }
+  .panel table { min-width: 760px; }
+  .tabs label { padding: 10px 12px; }
 }
 </style>
 </head>
@@ -407,5 +424,6 @@ td.note {
 </section>
   </div>
 </div>
+<nav class="back-bar"><a href="index.html">配布資料の一覧へ戻る</a></nav>
 </body>
 </html>

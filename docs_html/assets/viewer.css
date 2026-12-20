@@ -1,0 +1,742 @@
+/* スライドの各ページ、コマンド一覧、トップページ、配布資料の一覧の共通スタイル（配色は資料一覧とそろえる） */
+:root {
+    color-scheme: light;
+    --bg: #ffffff;
+    --text: #1c2420;
+    --text-sub: #55605a;
+    --line: #d5dcd8;
+    --soft: #f1f5f3;
+    --accent: #0b6b43;
+    --on-accent: #ffffff;
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #151a17;
+    --text: #e9eeeb;
+    --text-sub: #a5b0aa;
+    --line: #36403b;
+    --soft: #1f2622;
+    --accent: #6fd6a3;
+    --on-accent: #10231a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, system-ui, sans-serif;
+    line-height: 1.7;
+}
+
+button {
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: default;
+}
+
+a {
+    color: var(--accent);
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 2px;
+}
+
+/* ヘッダー */
+.viewer-header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    gap: 8px 20px;
+    padding: 10px 20px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+}
+
+/* 資料一覧へ戻るボタン（スライド表示では操作欄、それ以外では画面の下に固定） */
+.back-link {
+    justify-self: start;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.back-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.viewer-footer {
+    position: sticky;
+    bottom: 0;
+    z-index: 10;
+    display: flex;
+    padding: 10px 20px;
+    border-top: 1px solid var(--line);
+    background: var(--bg);
+}
+
+.slide-mode .viewer-footer {
+    display: none;
+}
+
+.viewer-title {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    font-size: 1rem;
+    font-weight: 700;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.viewer-tools {
+    display: flex;
+    flex-shrink: 0;
+    gap: 8px;
+}
+
+.theme-btn,
+.viewer-tools button {
+    flex-shrink: 0;
+    padding: 6px 12px;
+}
+
+/* 広い画面では右端、狭い画面では題名の隣に置く */
+.theme-btn {
+    order: 1;
+}
+
+.mode-switch {
+    display: flex;
+}
+
+.mode-switch button:first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.mode-switch button:last-child {
+    margin-left: -1px;
+    border-radius: 0 4px 4px 0;
+}
+
+.mode-switch button[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+}
+
+/* スライド表示：画面の高さに収め、操作欄がはみ出さないようにする */
+.slide-view {
+    display: none;
+}
+
+.slide-mode body {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+}
+
+.slide-mode .slide-view {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+}
+
+.slide-mode .document-view {
+    display: none;
+}
+
+.slide-stage {
+    container-type: size;
+    display: grid;
+    flex: 1;
+    min-height: 0;
+    margin: 16px 20px;
+    place-items: center;
+    touch-action: pan-y pinch-zoom;
+}
+
+.slide-image {
+    display: block;
+    width: min(100cqw, 100cqh * 16 / 9);
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+    object-fit: contain;
+    outline: 1px solid var(--line);
+}
+
+.slide-progress {
+    height: 3px;
+    background: var(--line);
+}
+
+.slide-progress div {
+    height: 100%;
+    background: var(--accent);
+}
+
+.slide-controls {
+    display: grid;
+    grid-template-columns: auto auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 20px;
+}
+
+.slide-controls button {
+    min-width: 112px;
+    padding: 9px 20px;
+    font-size: 1rem;
+}
+
+.slide-controls .next-btn {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--on-accent);
+}
+
+.slide-controls .next-btn:hover:not(:disabled) {
+    color: var(--on-accent);
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.slide-status {
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.slide-count {
+    margin-right: 12px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.slide-name {
+    color: var(--text-sub);
+    font-size: 0.875rem;
+}
+
+/* 全画面：スライドだけを表示する */
+.is-fullscreen body {
+    background: #000000;
+}
+
+.is-fullscreen .viewer-header,
+.is-fullscreen .slide-progress,
+.is-fullscreen .slide-controls {
+    display: none;
+}
+
+.is-fullscreen .slide-stage {
+    margin: 0;
+}
+
+.is-fullscreen .slide-image {
+    outline: 0;
+}
+
+/* ドキュメント表示 */
+.document-view {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+}
+
+.doc-slide {
+    scroll-margin-top: 72px;
+}
+
+.doc-slide + .doc-slide {
+    margin-top: 56px;
+}
+
+.doc-slide h2 {
+    margin-bottom: 12px;
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.doc-slide-num {
+    margin-right: 10px;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+}
+
+.doc-slide-zoom {
+    display: block;
+    border: 1px solid var(--line);
+    cursor: zoom-in;
+}
+
+.doc-slide-zoom:hover {
+    border-color: var(--accent);
+}
+
+.doc-slide-zoom img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #ffffff;
+    object-fit: contain;
+}
+
+.slide-paragraphs {
+    margin-top: 16px;
+}
+
+.para-item {
+    padding: 3px 0;
+}
+
+.para-item a {
+    overflow-wrap: anywhere;
+}
+
+.slide-notes {
+    margin-top: 12px;
+    padding: 12px 16px;
+    background: var(--soft);
+    font-size: 0.9rem;
+}
+
+.code-box {
+    margin-top: 16px;
+    border: 1px solid var(--line);
+}
+
+.code-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 8px 6px 16px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text-sub);
+    font-size: 0.875rem;
+}
+
+.copy-btn {
+    padding: 4px 12px;
+}
+
+.code-box pre {
+    overflow-x: auto;
+    padding: 12px 16px;
+    background: var(--soft);
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 0.9rem;
+}
+
+.code-box code {
+    font-family: inherit;
+}
+
+/* 目次・キー操作・拡大表示 */
+dialog {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    color: var(--text);
+}
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.dialog-header {
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+}
+
+.dialog-header h2 {
+    font-size: 1rem;
+}
+
+.dialog-header button {
+    padding: 5px 12px;
+}
+
+.toc-dialog {
+    width: min(380px, 100vw);
+    max-width: none;
+    height: 100vh;
+    height: 100dvh;
+    max-height: none;
+    margin: 0;
+    border-width: 0 1px 0 0;
+}
+
+.toc-dialog ol {
+    padding: 8px;
+    list-style: none;
+}
+
+.toc-dialog li button {
+    display: grid;
+    grid-template-columns: 96px 1.75em minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 8px;
+    border-color: transparent;
+    line-height: 1.45;
+    text-align: left;
+    white-space: normal;
+}
+
+.toc-dialog li button[aria-current="true"] {
+    border-color: var(--accent);
+    background: var(--soft);
+}
+
+.toc-dialog img {
+    display: block;
+    width: 96px;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--line);
+    background: #ffffff;
+    object-fit: contain;
+}
+
+.toc-num {
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    text-align: right;
+}
+
+.help-dialog {
+    width: min(480px, calc(100vw - 32px));
+    margin: auto;
+    border-radius: 4px;
+}
+
+.help-dialog p {
+    padding: 14px 16px 0;
+    color: var(--text-sub);
+    font-size: 0.875rem;
+}
+
+.help-dialog table {
+    width: calc(100% - 32px);
+    margin: 8px 16px 16px;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.help-dialog th,
+.help-dialog td {
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+    font-weight: 400;
+    text-align: left;
+}
+
+.help-dialog th {
+    width: 45%;
+    font-weight: 700;
+}
+
+.zoom-dialog {
+    max-width: none;
+    max-height: none;
+    margin: auto;
+    border: 0;
+    cursor: zoom-out;
+}
+
+.zoom-dialog img {
+    display: block;
+    max-width: 96vw;
+    max-height: 94vh;
+    background: #ffffff;
+}
+
+/* コマンド一覧（command_doc.html） */
+.command-page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+}
+
+.command-page h1 {
+    font-size: 1.5rem;
+}
+
+.mode-group {
+    margin-top: 32px;
+}
+
+.mode-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--accent);
+}
+
+.mode-header h2 {
+    font-size: 1.125rem;
+}
+
+.prompt,
+.cmd-table code {
+    font-family: Consolas, "Courier New", monospace;
+    font-weight: 700;
+}
+
+.prompt {
+    color: var(--accent);
+}
+
+.cmd-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cmd-table th,
+.cmd-table td {
+    width: 33%;
+    padding: 10px 12px 10px 0;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+.cmd-table th {
+    color: var(--text-sub);
+    font-size: 0.875rem;
+}
+
+/* トップページと配布資料の一覧 */
+.entry-header {
+    position: static;
+    padding-top: 20px;
+    border-bottom: 0;
+}
+
+.entry-page {
+    max-width: 800px;
+    min-height: calc(100vh - 118px); /* 戻るボタンの欄を画面の下端にそろえる */
+    min-height: calc(100dvh - 118px);
+    margin: 0 auto;
+    padding: 32px 20px 80px;
+}
+
+.entry-page h1 {
+    font-size: 2rem;
+    line-height: 1.35;
+    word-break: auto-phrase;
+}
+
+.entry-lead {
+    margin-top: 12px;
+    color: var(--text-sub);
+    word-break: auto-phrase;
+}
+
+.entry-list {
+    margin-top: 40px;
+    border-top: 1px solid var(--line);
+    list-style: none;
+}
+
+.entry-list a {
+    display: block;
+    padding: 20px 4px;
+    border-bottom: 1px solid var(--line);
+    color: var(--text);
+    text-decoration: none;
+}
+
+.entry-list strong {
+    display: block;
+    color: var(--accent);
+    font-size: 1.25rem;
+    line-height: 1.5;
+}
+
+.entry-list a:hover {
+    background: var(--soft);
+}
+
+.entry-list a:hover strong {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.entry-list span {
+    color: var(--text-sub);
+    font-size: 0.9375rem;
+}
+
+/* スマホ・狭い画面 */
+@media (max-width: 768px) {
+    .viewer-header {
+        flex-wrap: wrap;
+        padding: 10px 12px;
+    }
+
+    .viewer-tools {
+        flex-wrap: wrap;
+        order: 1;
+        gap: 6px;
+        width: 100%;
+    }
+
+    .theme-btn {
+        order: 0;
+    }
+
+    .theme-btn,
+    .viewer-tools button {
+        padding: 7px 9px;
+        font-size: 0.8125rem;
+    }
+
+    .help-btn {
+        display: none;
+    }
+
+    .doc-slide {
+        scroll-margin-top: 112px;
+    }
+
+    .entry-page {
+        padding-top: 16px;
+    }
+
+    .entry-page h1 {
+        font-size: 1.625rem;
+    }
+
+    .slide-stage {
+        margin: 12px;
+    }
+
+    .slide-controls {
+        grid-template-columns: auto minmax(0, 1fr) auto;
+        gap: 10px 8px;
+        padding: 10px 12px 12px;
+    }
+
+    .slide-controls .back-link {
+        grid-row: 2;
+        grid-column: 1 / -1;
+    }
+
+    .slide-controls button {
+        min-width: 96px;
+        padding: 11px 12px;
+    }
+
+    .slide-count {
+        margin-right: 0;
+    }
+
+    .slide-name {
+        display: none;
+    }
+}
+
+/* 横向きのスマホなど、高さの低い画面 */
+@media (max-height: 480px) {
+    .viewer-header {
+        flex-wrap: nowrap;
+        padding: 5px 12px;
+    }
+
+    .viewer-tools {
+        flex-wrap: nowrap;
+        width: auto;
+    }
+
+    .slide-stage {
+        margin: 6px 12px;
+    }
+
+    .slide-controls {
+        grid-template-columns: auto auto minmax(0, 1fr) auto;
+        padding: 5px 12px;
+    }
+
+    .slide-controls .back-link {
+        grid-row: auto;
+        grid-column: auto;
+    }
+
+    .slide-controls button {
+        padding: 5px 12px;
+    }
+}
+
+/* 印刷：表示中のモードに関係なく、ドキュメント表示を印刷する */
+@media print {
+    .viewer-header,
+    .viewer-footer,
+    .slide-view,
+    dialog {
+        display: none !important;
+    }
+
+    html body {
+        display: block !important;
+        height: auto !important;
+        overflow: visible !important;
+        background: #ffffff !important;
+        color: #000000 !important;
+    }
+
+    .document-view {
+        display: block !important;
+        max-width: none;
+        padding: 0;
+    }
+
+    .doc-slide {
+        break-inside: avoid;
+    }
+}
