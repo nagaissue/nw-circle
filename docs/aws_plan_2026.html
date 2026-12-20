@@ -93,6 +93,38 @@
       margin: 12px 0 28px;
     }
 
+    .back-bar {
+      position: sticky;
+      bottom: 0;
+      margin: 40px -16px -40px;
+      padding: 10px 20px;
+      border-top: 1px solid #d5dcd8;
+      background: #fff;
+    }
+
+    .back-bar a {
+      display: inline-block;
+      padding: 6px 14px;
+      border: 1px solid #d5dcd8;
+      border-radius: 4px;
+      color: #1c2420;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.7;
+      text-decoration: none;
+    }
+
+    .back-bar a:hover {
+      border-color: #0b6b43;
+      color: #0b6b43;
+    }
+
+    @media print {
+      .back-bar {
+        display: none;
+      }
+    }
+
     @media (max-width: 600px) {
       .wrap {
         padding: 24px 16px;
@@ -116,7 +148,9 @@
     <h1>AWS活動計画</h1>
 
     <ul>
+      <li>作成者：永井</li>
       <li>作成日：2026-12-19</li>
+      <li>更新日：2026-12-21</li>
       <li>指導：永井、奥山</li>
       <li>参加者：サークルメンバーおよびAWSコースを受講する者</li>
       <li>関連記事：<a href="https://zenn.dev/nagaissue/articles/aws_for_nwcircle" target="_blank" rel="noopener">AWSをサークルで</a></li>
@@ -163,7 +197,6 @@
         </tr>
       </tbody>
     </table>
-    <p>12/28と1/4は冬休み中、1/11は冬休みの最終日（成人の日）なので活動しない。</p>
 
     <h2>3. コースのモジュール構成</h2>
     <p>UBC Extended Learningのコース紹介<sup class="cite"><a href="#ref-4">[4]</a></sup>によると、10モジュール、6つのラボ、ケーススタディ1つ、模擬試験1回で、合計20〜22時間ほどかかる。</p>
@@ -276,31 +309,31 @@
           <td class="center">2</td>
           <td class="center">1/18</td>
           <td class="center">2・3の確認、4</td>
-          <td>冬休みの分を章末の確認ページで短く確かめる。残りの時間はモジュール4に使う：責任共有モデル、IAM。</td>
+          <td>冬休みの分を章末の確認ページで短く確かめ、残りの時間でモジュール4（責任共有モデル、IAM）を学ぶ。</td>
         </tr>
         <tr>
           <td class="center">3</td>
           <td class="center">1/25</td>
           <td class="center">5</td>
-          <td>ネットワーク：VPC、サブネット、セキュリティグループ</td>
+          <td>ネットワーク（VPC、サブネット、セキュリティグループ）を学ぶ。</td>
         </tr>
         <tr>
           <td class="center">4</td>
           <td class="center">2/1</td>
           <td class="center">6</td>
-          <td>コンピューティング：EC2とラボを中心に扱う。</td>
+          <td>コンピューティング（EC2）を、ラボを中心に学ぶ。</td>
         </tr>
         <tr>
           <td class="center">5</td>
           <td class="center">2/8</td>
           <td class="center">7</td>
-          <td>ストレージ：EBS、S3</td>
+          <td>ストレージ（EBS、S3）を学ぶ。</td>
         </tr>
         <tr>
           <td class="center">6</td>
           <td class="center">2/15</td>
           <td class="center">8</td>
-          <td>データベース：RDS</td>
+          <td>データベース（RDS）を学ぶ。</td>
         </tr>
         <tr>
           <td class="center">7</td>
@@ -312,7 +345,7 @@
           <td class="center">—</td>
           <td class="center">3月</td>
           <td class="center">—</td>
-          <td>各自でモジュール9と10を確認してから最終試験を受け、70点以上で修了する。遅れた人が追いつく期間にする。</td>
+          <td>遅れた分を各自で補う。モジュール9と10を確認してから最終試験を受け、70点以上で修了する。<strong>期限の1日前までには合格しておく。</strong></td>
         </tr>
       </tbody>
     </table>
@@ -337,6 +370,7 @@
     </ol>
 
   </div>
+  <nav class="back-bar"><a href="index.html">配布資料の一覧へ戻る</a></nav>
 </body>
 
 </html>
