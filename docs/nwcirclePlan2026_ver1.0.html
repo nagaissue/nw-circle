@@ -111,7 +111,24 @@
       margin: 8px 0;
       padding-left: 1.4em;
     }
-  
+
+    h3 {
+      font-size: 12pt;
+      margin: 24px 0 4px;
+    }
+
+    /* 補足（対象読者や必要なアカウント） */
+    p.note {
+      text-indent: 0;
+      padding: 8px 12px;
+      border-left: 4px solid #3d6fa5;
+      background: #f4f9fc;
+    }
+
+    p.end {
+      text-align: right;
+    }
+
 /* 一覧へ戻るボタン（画面の下に固定し、印刷には出さない） */
 .back-bar { position: sticky; bottom: 0; padding: 10px 20px; border-top: 1px solid #d5dcd8; background: #fff; }
 .back-bar a { display: inline-block; padding: 6px 14px; border: 1px solid #d5dcd8; border-radius: 4px; color: #1c2420; font-size: 14px; font-weight: 600; line-height: 1.7; text-decoration: none; }
@@ -135,15 +152,19 @@
         <div class="title">ネットワークサークル活動計画</div>
       </div>
       <p class="meta">作成日：2026年4月26日</p>
+      <p class="meta">更新日：2026年10月8日（Ver.1.4）</p>
       <p class="meta">作成者：永井秀汰</p>
     </div>
 
-    <h2>1. 年間活動計画</h2>
-    <p>2026年度はCisco Packet
-      Tracerを用いたネットワーク構築シミュレーションに加えてWindowsによるネットワーク構築やLinux／Windowsサーバ構築など，ネットワークに限らず幅広い分野の学習活動を計画する．</p>
+    <p class="note">対象読者：ネットワークサークルのメンバー</p>
 
+    <h2>1. 概要（後期）</h2>
+    <p>2026年度はCisco Packet Tracerを用いた通信ネットワーク構築を主として，クラウド，AI，Git/GitHubなど，通信ネットワーク構築に限らず他分野の学習活動を盛込んだ計画とする．</p>
+    <p>当初予定していた「第2期 サーバ構築」計画を見直し，後期は「通信ネットワーク構築+α」と題して，通信ネットワークを主として他分野に触れていく．</p>
+
+    <h2>2. 年間活動計画</h2>
     <table>
-      <caption>表1 年間活動計画（4/26時点）</caption>
+      <caption>表1 年間活動計画</caption>
       <thead>
         <tr>
           <th>期間</th>
@@ -154,9 +175,9 @@
       </thead>
       <tbody>
         <tr>
-          <td class="period" rowspan="6">第1期<br>ネットワーク構築</td>
+          <td class="period" rowspan="5">第1期<br>～通信ネットワーク構築～</td>
           <td>4月</td>
-          <td>・ネットワークの歴史<br>・ネットワークの基礎知識<br>～Cisco Packet Tracer～<br>・基本操作<br>・IPv4/IPv6アドレッシング</td>
+          <td>・ネットワークの歴史<br>・ネットワークの基礎知識<br>～Cisco Packet Tracer～<br>・基本操作<br>・IPv4／IPv6アドレッシング</td>
           <td>・春休み（～4/2）<br>・オリエンテーション（4/6）</td>
         </tr>
         <tr>
@@ -172,7 +193,7 @@
         <tr>
           <td>7月</td>
           <td>・IoT（MQTT）</td>
-          <td>・学校祭（7/18,19）</td>
+          <td>・学校祭（7/18，19）</td>
         </tr>
         <tr>
           <td>8月</td>
@@ -180,40 +201,37 @@
           <td>・夏休み（8/1～23）</td>
         </tr>
         <tr>
+          <td class="period" rowspan="7">後期<br>～通信ネットワーク構築+α～</td>
           <td>9月</td>
-          <td>～Windows～<br>・Windows基本操作<br>・ネットワークコマンド操作</td>
-          <td>・集中実習<br>（9/14～30）</td>
+          <td>・後期活動計画の導入</td>
+          <td>・集中実習<br>（9/14～9/30）</td>
         </tr>
         <tr>
-          <td class="period" rowspan="3">第2期<br>サーバ構築</td>
           <td>10月</td>
-          <td>・Virtualbox基本操作<br>・Linux基本操作</td>
+          <td>・通信ネットワーク<br>・AI・Git/GitHub</td>
           <td></td>
         </tr>
         <tr>
           <td>11月</td>
-          <td>・SSHサーバ</td>
+          <td>・通信ネットワーク<br>・AI・Git/GitHub</td>
           <td></td>
         </tr>
         <tr>
           <td>12月</td>
-          <td>・ファイル共有サーバ</td>
-          <td>・集中実習（12/8～14）<br>・冬休み（12/26～）<br>・大会出場者募集</td>
+          <td>・通信ネットワーク<br>・クラウド</td>
+          <td>・集中実習（12/8～12/12，12/14）<br>・冬休み（12/26～）<br>・大会出場者募集</td>
         </tr>
         <tr>
-          <td></td>
           <td>1月</td>
-          <td></td>
+          <td>・通信ネットワーク<br>・クラウド</td>
           <td>・冬休み（～1/11）<br>・大会出場者募集</td>
         </tr>
         <tr>
-          <td></td>
           <td>2月</td>
-          <td>・活動振り返り<br>・送別会</td>
-          <td>・ポリテックビジョン<br> （2/19,20）</td>
+          <td>・今年度の活動振返り<br>・送別会</td>
+          <td>・ポリテックビジョン<br> （2/19，20）</td>
         </tr>
         <tr>
-          <td></td>
           <td>3月</td>
           <td>・次年度サークル計画報告</td>
           <td>・春休み（3/5～）</td>
@@ -221,13 +239,46 @@
       </tbody>
     </table>
 
-    <h2>2. 活動方針</h2>
+    <h2>3. 計画内容</h2>
+    <p>各分野で取組む予定である活動事項を列挙する．</p>
+
+    <h3>3.1 通信ネットワーク</h3>
+    <ul>
+      <li>ネットワークの歴史を学ぶ</li>
+      <li>OSI参照モデルの各レイヤーを体系的に学び，レイヤーごとに深掘りする</li>
+      <li>冗長通信ネットワーク構築を盛り込む</li>
+      <li>Cisco Packet Tracerの復習問題と解答を用意する</li>
+      <li>セキュアな通信ネットワーク構築に触れる</li>
+    </ul>
+
+    <h3>3.2 クラウド</h3>
+    <ul>
+      <li>AWSを用いたクラウド構築を行う</li>
+      <li>AWS資格取得に向けた内容を盛り込む</li>
+      <li>マイクラサーバ構築を題材として検討する</li>
+    </ul>
+    <p class="note">AWSアカウントが必要</p>
+
+    <h3>3.3 AI・Git/GitHub</h3>
+    <ul>
+      <li>生成AI，AIエージェント，AI IDEなどAIの種類を知る</li>
+      <li>ローカルLLMを体験する</li>
+      <li>これまで使用してきたAIを紹介する</li>
+      <li>Agent Skillsの紹介（自作含む）</li>
+      <li>Git/GitHubを学習内容に盛り込む</li>
+      <li>VS Codeを活用する</li>
+    </ul>
+    <p class="note">GitHubアカウントが必要</p>
+
+    <h2>4. 活動方針</h2>
     <p>サークル活動は主に作成資料（パワーポイント等）をもとに学習を進める．また，サークルメンバーのレベルに応じた柔軟な活動体制をとっていく．</p>
     <p>サークル活動において独自の取組みとして挙げられるものを以下に示す．</p>
     <ul>
       <li>オリジナル教材の作成・共有・更新</li>
       <li>IT豆知識</li>
     </ul>
+
+    <p class="no-indent end">以上</p>
 
   </div>
 <nav class="back-bar"><a href="index.html">配布資料の一覧へ戻る</a></nav>
