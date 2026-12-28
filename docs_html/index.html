@@ -219,6 +219,40 @@
             overflow-wrap: anywhere;
         }
 
+        /* トップページへ戻るボタン（配布資料の一覧と同じ見た目。画面の下に固定し、印刷には出さない） */
+        .viewer-footer {
+            position: sticky;
+            bottom: 0;
+            z-index: 10;
+            display: flex;
+            padding: 10px 20px;
+            border-top: 1px solid var(--line);
+            background: var(--bg);
+        }
+
+        .back-link {
+            padding: 6px 14px;
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            background: var(--bg);
+            color: var(--text);
+            font-size: 0.875rem;
+            font-weight: 600;
+            text-decoration: none;
+            white-space: nowrap;
+        }
+
+        .back-link:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+
+        @media print {
+            .viewer-footer {
+                display: none;
+            }
+        }
+
         @media (max-width: 600px) {
             .portal-header {
                 flex-direction: column;
@@ -477,6 +511,10 @@
         </article>
 
     </main>
+
+    <footer class="viewer-footer">
+        <a href="../index.html" class="back-link">トップページへ戻る</a>
+    </footer>
 
     <script>
         const root = document.documentElement;

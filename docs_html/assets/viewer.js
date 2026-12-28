@@ -6,11 +6,13 @@
     const root = document.documentElement;
     const THEME_KEY = 'network_circle_theme'; // index.html と共有する
 
-    // 表示する前にテーマを決める（未設定なら端末の設定に合わせる）
+    // 表示する前にテーマを決める
+    // 優先順：利用者が選んだテーマ → ページの初期値（<html data-default-theme>）→ 端末の設定
     let savedTheme = null;
     try { savedTheme = localStorage.getItem(THEME_KEY); } catch (e) { /* 保存できない環境 */ }
+    const defaultTheme = root.getAttribute('data-default-theme');
     const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    root.setAttribute('data-theme', savedTheme || (prefersDark ? 'dark' : 'light'));
+    root.setAttribute('data-theme', savedTheme || defaultTheme || (prefersDark ? 'dark' : 'light'));
 
     // ドキュメント表示が一瞬見えるのを防ぐ
     if (root.hasAttribute('data-slides')) root.classList.add('slide-mode');
