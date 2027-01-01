@@ -8,10 +8,10 @@ published: true
 
 :::message
 **対象読者**
-ネットワークサークルのメンバー（AWS・クラウドを初めて学ぶ人）
+ネットワークサークルのメンバーおよびクラウドとりわけAWSを学んでいる方
 
 **最終更新日**
-2026年12月14日
+2026年1月1日
 :::
 
 [2026年度ネットワークサークル活動計画](./nwcircle-plan2026)にある通り、ネットワークサークルでは12月から1月にかけて、通信ネットワークと並行してクラウド（AWS）を学びます。
@@ -156,12 +156,8 @@ flowchart LR
 実際に、身近な企業もAWSを使っています。
 
 - **大創産業（DAISO）:** 2013年にクラウドへの移行を決め、2018年には全国の店舗のレジ（POS）のデータをまとめて処理する仕組みをAWS上に作りました。2022年にはデータを見える化するサービス（Amazon QuickSight）を導入し、約40のダッシュボード（売上などの数字をグラフでまとめて見られる画面）を全社に広げています。このサービスへの切り替えで、データ分析の道具にかかる運用費用を年間で約1,600万円減らしたと紹介されています（2022年12月時点）。[^daiso]
-- **Cygames（2026年12月のニュース）:** 外部の事業者が管理するサーバへの不正アクセスを受け、メンテナンス中の「ウマ娘 プリティーダービー」「グランブルーファンタジー」など5作の運用環境をAWSへ移すと発表しました。同じサーバを一から作り直すより、AWSに移した方が早く再開できると判断したためです。クラウドの「すぐ用意できる」という利点が生かされた例です。[^cygames]
+- **Cygames（2026年12月のニュース）:** 外部の事業者が管理するサーバへの不正アクセスを受け、メンテナンス中の「ウマ娘 プリティーダービー」「グランブルーファンタジー」など5作の運用環境をAWSへ移すと発表しました。同じサーバを一から作り直すより、AWSに移した方が早く再開できると判断したためです。クラウドの「すぐ用意できる」という利点が生かされた例です。[^cygames1][^cygames2]
 - **NEC:** 1.2の年表に出てきた生成AIのサービス Amazon Bedrock を使い、生成AI「Claude」を最大12万人の全社員が使える環境を、約2週間で作ったとAWSのブログで紹介されています。会話のデータを日本国内のリージョンだけで処理する設計にしています。[^nec]
-
-:::message
-Cygamesの件は、記事の更新日の時点で対応が続いているニュースです。最新の状況は各社の発表を確認してください。
-:::
 
 ## 2. オンプレミスとクラウドのネットワークの違い
 
@@ -336,7 +332,8 @@ flowchart TB
 [^region]: [AWS リージョン（AWS公式ドキュメント）](https://docs.aws.amazon.com/ja_jp/global-infrastructure/latest/regions/aws-regions.html)、[Azure リージョンの一覧（Microsoft Learn）](https://learn.microsoft.com/ja-jp/azure/reliability/availability-zones-region-support)、[リージョンとゾーンの違いを教えてください。（さくらのクラウド）](https://cloud.sakura.ad.jp/faq/region-and-zone-difference/)
 [^govcloud]: [ガバメントクラウド整備のためのクラウドサービスの提供 －令和8年度募集－における審査結果（デジタル庁、PDF）](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/d6b5753c-c4eb-4ee6-92d0-21b3fa945a82/8bcd22f0/20260327_policies_gov_cloud_outline_01.pdf)
 [^daiso]: [Daiso Built Data Analysis Tools Using AWS（AWS導入事例）](https://aws.amazon.com/solutions/case-studies/daiso-case-study/)
-[^cygames]: [Cygames、ウマ娘・グラブルなど5作をAWS移行　「一から構築」より早期再開を優先（ビジネス＋IT／Yahoo!ニュース、2026年12月11日）](https://news.yahoo.co.jp/articles/88b2e11e69fbf66f8d3334dfb5400d36ed62ab41)
+[^cygames1]: [緊急メンテ中の「ウマ娘」「グラブル」など、AWSに移行へ　約2週間で再開目指す（1/2 ページ） - ITmedia NEWS](https://www.itmedia.co.jp/news/article/2612/10/2000003921/)
+[^cygames2]: [『ウマ娘』予定通り運営再開　不正アクセス起因で停止も、わずか2週間でサーバーのAWS移行完了（オタク総研） - Yahoo!ニュース](https://news.yahoo.co.jp/articles/ac78212603799c2af414c8154852c0c06a407788)
 [^nec]: [2週間で12万人規模へ – NEC が Claude Desktop on Amazon Bedrock で実現したセキュアな全社 AI 環境（AWSブログ）](https://aws.amazon.com/jp/blogs/news/nec-claude-desktop-bedrock-120k-users-2-weeks/)
 
 ---
