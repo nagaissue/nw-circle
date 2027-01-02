@@ -1,5 +1,13 @@
 # サークル計画・概要 なぜなぜ質問記録
 
+## 2027-01-02
+
+- 未完了の作業
+  - AGENTS.md、CONTINUE.md、README.md、docs/project_overview.md の docs_html の記述を新しい構成に合わせる
+  - docs/slides.html の一覧に載っていない docs/20_ネットワークの歴史・改.html を一覧に載せるか決める（載せる場合はカードを追加する）
+- 次回予定の作業
+  - ルートの index.html と docs/index.html をブラウザで開き、スライド一覧へのリンクと見た目を確かめる
+
 ## 2026-12-20
 
 - 未完了の作業
